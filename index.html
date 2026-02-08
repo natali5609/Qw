@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Непослушный язычок</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    
+    <!-- Подключаем 3 новых красивых шрифта от Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Comfortaa:wght@500;700&family=Lobster&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* Основной мягкий круглый шрифт для текста */
+            font-family: 'Comfortaa', sans-serif; 
+            background: #ffecd2;
+            background-image: radial-gradient(circle at 20% 30%, rgba(255, 182, 193, 0.4) 0%, transparent 50%),
+                              radial-gradient(circle at 80% 80%, rgba(173, 216, 230, 0.4) 0%, transparent 50%);
+            color: #333;
+            overflow-x: hidden;
+        }
+        .header {
+            text-align: center;
+            padding: 35px 20px 25px;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 25px rgba(255, 154, 158, 0.4);
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            /* Сказочный шрифт для главного заголовка */
+            font-family: 'Lobster', cursive; 
+            color: #fff;
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 1px;
+            text-shadow: 2px 3px 5px rgba(230, 80, 110, 0.5); /* Красивое розовое свечение */
+        }
+        .header p {
+            /* Рукописный шрифт для подзаголовка */
+            font-family: 'Caveat', cursive; 
+            color: #fff;
+            font-size: 26px;
+            margin-top: 5px;
+            margin-bottom: 0;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        .container {
+            padding: 0 15px 30px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 25px 20px 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            border: 2px dashed #ffb6c1;
+            position: relative;
+        }
+        .card-icon {
+            font-size: 40px;
+            position: absolute;
+            top: -25px;
+            right: 20px;
+            background: #fff;
+            border-radius: 50%;
+            padding: 5px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border: 2px solid #ffe4e1;
+        }
+        .card h2 {
+            /* Сказочный шрифт для названий уроков */
+            font-family: 'Lobster', cursive;
+            color: #ff5277;
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        .card p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .card p strong {
+            color: #ff6b81;
+        }
+        .btn {
+            display: block;
+            text-align: center;
+            background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 16px;
+            box-shadow: 0 6px 15px rgba(79, 172, 254, 0.4);
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        .btn-pink { 
+            background: linear-gradient(to right, #ff758c 0%, #ff7eb3 100%); 
+            box-shadow: 0 6px 15px rgba(255, 117, 140, 0.4); 
+        }
+        .btn-green { 
+            background: linear-gradient(to right, #43e97b 0%, #38f9d7 100%); 
+            box-shadow: 0 6px 15px rgba(67, 233, 123, 0.4); 
+            color: #1a6d54; /* Чуть темнее текст для зеленой кнопки, чтобы лучше читалось */
+        }
+        
+        .btn:active { 
+            transform: scale(0.96); 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        .decor { 
+            font-size: 20px; 
+            text-align: center; 
+            margin: 25px 0; 
+            letter-spacing: 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>🌸 Спасибо за покупку!! 🌸</h1>
+        <p>Ваши материалы готовы 👧👦</p>
+    </div>
+
+    <div class="container">
+        
+        <!-- КАРТОЧКА 1: Стихи -->
+        <div class="card">
+            <div class="card-icon">👅</div>
+            <h2>1) Стихи для запуска речи</h2>
+            <p>Авторские стихи «Непослушный язычок». Идеально подходят для артикуляционной гимнастики и запуска речи в формате PDF 🌻.</p>
+            <a href="https://cloud.mail.ru/public/rttC/2tdcQhgoo" target="_blank" class="btn btn-pink">📚 Открыть стихи</a>
+        </div>
+
+        <div class="decor">🌷✨🌺</div>
+
+        <!-- КАРТОЧКА 2: Непослушный язычок -->
+        <div class="card">
+            <div class="card-icon">👶</div>
+            <h2>2) Непослушный язычок</h2>
+            <p><strong>Для малышей от 0 до 3 лет (версия 2022).</strong><br> 
+            Логопедические песни и упражнения. Вы получаете 16 уроков по 2-3 минуты. Включайте в любое удобное время! 🎶</p>
+            <a href="https://disk.yandex.ru/d/h9Ckv2pdskuz6Q" target="_blank" class="btn">☁️ Папка Яндекс.Диск</a>
+            <a href="https://cloud.mail.ru/public/GjVy/NfehKsxdt" target="_blank" class="btn btn-green">☁️ Папка Облако Mail.ru</a>
+        </div>
+
+        <div class="decor">🦋🌼🍀</div>
+
+        <!-- КАРТОЧКА 3: Маленькие гении -->
+        <div class="card">
+            <div class="card-icon">🎓</div>
+            <h2>3) Маленькие гении</h2>
+            <p><strong>Курс подойдет для деток от 3 до 6 лет (2024 год).</strong><br>
+            Это 31 урок примерно по 5 минут каждый, где изучают каждый звук алфавита в игровой — групповой форме 🧩🎨.</p>
+            <a href="https://cloud.mail.ru/public/D9UL/HdXXJrwuL" target="_blank" class="btn btn-pink">🚀 Открыть курс</a>
+        </div>
+
+    </div>
+
+    <script>
+        // Инициализация Telegram Web App
+        let tg = window.Telegram.WebApp;
+        tg.expand(); 
+        tg.ready();
+    </script>
+</body>
+</html>
